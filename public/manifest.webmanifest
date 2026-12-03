@@ -1,0 +1,10 @@
+{
+  "name": "K MAN: THE PRIDE — Dilshanz Games",
+  "short_name": "K Man",
+  "description": "3D open-world superhero action game in New York City by Dilshanz Games.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070910",
+  "theme_color": "#070910"
+}

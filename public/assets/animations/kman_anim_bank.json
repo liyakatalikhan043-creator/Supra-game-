@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "hero": "K MAN: THE PRIDE",
+  "totalStates": 120,
+  "sampleRateHz": 60,
+  "signatures": [
+    "cape_glide_spread",
+    "heroic_fist_charge",
+    "super_hover_arms_crossed",
+    "supersonic_barrel_roll",
+    "carry_civilian_hover",
+    "carry_civilian_fly_cruise",
+    "vehicle_overhead_walk",
+    "building_wall_perch",
+    "laser_eye_sweep_air",
+    "sonic_clap_shockwave",
+    "victory_sky_salute",
+    "landing_dust_brush"
+  ],
+  "notes": "120-state articulated superhero animation bank with multi-layer upper/lower body & cape wind physics."
+}

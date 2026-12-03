@@ -1,0 +1,6 @@
+{
+  "name": "K MAN: THE PRIDE",
+  "description": "3D open-world superhero action game set in a New York-inspired metropolis with Central Park, sandy beaches, high-speed flight, dual lasers, and super strength by Dilshanz Games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
